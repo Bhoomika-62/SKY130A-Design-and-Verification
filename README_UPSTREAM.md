@@ -201,7 +201,6 @@ $ cp /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc ./.magicrc
 % readspice /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
 % load sky130_fd_sc_hd__and2_1
 ```
-![spice_metadata](Resources/Lab2/spice_metadata.png)
 
 
 ### Abstract views
@@ -241,13 +240,11 @@ We can edit the cell by making it editable.
 % cellname writeable sky130_fd_sc_hd__and2_1 true
 % gds write test
 ```
-![editing](Resources/Lab2/editing.png)
 
 And after restarting magic and reloading it, we still get an unchanged cell
 ```
 % gds read test
 ```
-![reload](Resources/Lab2/reload.png)
 
 
 
@@ -257,13 +254,11 @@ And after restarting magic and reloading it, we still get an unchanged cell
 % ext2spice lvs
 % ext2spice
 ```
-![spice](Resources/Lab2/spice.png)
+
 ```
 % ext2spice cthresh 0.01
 % ext2spice
 ```
-![spice_c](Resources/Lab2/spice_c.png)
-
 ```
 % ext2sim labels on
 % ext2sim
@@ -276,7 +271,6 @@ And after restarting magic and reloading it, we still get an unchanged cell
 % ext2spice extresist on
 % ext2spice
 ```
-![spice_rc](Resources/Lab2/spice_rc.png)
 
 
 ### DRC
@@ -577,7 +571,7 @@ Errors corrected
 OpenLANE is an automated RTL to GDSII flow based on several components including OpenROAD, Yosys, Magic, Netgen, Fault, OpenPhySyn, CVC, SPEF-Extractor and custom methodology scripts for design exploration and optimization. The flow performs full ASIC implementation steps from RTL all the way down to GDSII.
 
 ### Design Flow
-![flow.ong](Resources/OpenLane/TheOpenLaneFlowInfographic.png)
+![TheOpenLaneFlowInfographic.ong](Resources/OpenLane/TheOpenLaneFlowInfographic.png)
 
 1. **Synthesis**
     1. `yosys/abc` - Perform RTL synthesis and technology mapping.
