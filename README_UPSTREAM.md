@@ -1,10 +1,8 @@
-# SKY130A-Design-and-Verificatio
-![Workshop-Flyer](Resources/Lab1/Workshop-Flyer.jpeg)<br /><br />
-This repository contains the documentation of the work done during a five-day physical verification workshop carried out by VSD.
+# SKY130A-Design-and-Verification
 
 The workshop describes the physical verification process that takes place during an RTL to GDSII flow using Skywater 130nm Technology, including DRC and LVS tests. This helps the participants get ready for the tape out and is particularly helpful for chip fabrication. The workshop assists in locating and fixing violations made during the physical verification stage.
 
-More information about the workshop can be found at [https://www.vlsisystemdesign.com/physical-verification-using-sky130/](https://www.vlsisystemdesign.com/physical-verification-using-sky130/)
+More information about the workshop can be found at [https://vsdiat.vlsisystemdesign.com/]
 
 
 A special thanks to Tim, Kunal, and Sumanto for creating and helping out during this fantastic workshop
@@ -18,7 +16,6 @@ A special thanks to Tim, Kunal, and Sumanto for creating and helping out during 
 * [Chapter 3 - DRC Issues](#Chapter-3---DRC-Issues)
 * [Chapter 4 - LVS](#Chapter-4---LVS)
 * [Additional Content - OpenLANE Design Flow](#Additional-Content---OpenLANE-Design-Flow)
-* [Workshop Certificate](#Workshop-Certificate)
 
 ## Chapter 0 - Getting the tools
 
