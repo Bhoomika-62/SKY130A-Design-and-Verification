@@ -1,4 +1,4 @@
-# Physical_Verification_SKY130A
+# SKY130A-Design-and-Verificatio
 ![Workshop-Flyer](Resources/Lab1/Workshop-Flyer.jpeg)<br /><br />
 This repository contains the documentation of the work done during a five-day physical verification workshop carried out by VSD.
 
