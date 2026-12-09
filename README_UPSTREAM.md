@@ -118,13 +118,9 @@ $ cd ../netgen
 $ cp /usr/local/share/pdk/sky130A/libs.tech/netgen//sky130A_setup.tcl .
 ```
 Checking if magic works
-![mag_test](Resources/Lab1/mag_test.png)<br /><br />
 Checking if xschem works
-![xschem_test](Resources/Lab1/xschem_test.png)<br /><br />
 Checking if netgen works
-![netgen_test](Resources/Lab1/netgen_test.png)<br /><br />
 Checking if ngspice works
-![spice_test](Resources/Lab1/spice_test.png)<br /><br />
 ### Creating inverter schematic using xschem
 An initial schematic is made by placing components from the open_pdk library<br />
 The required changes to the properties of the device can be made here and will automatically reflect in the layout
@@ -136,9 +132,8 @@ The circuit can be simulated in ngspice. *make sure to disable .subckt in the si
 The original schematic can be used to export a netlist, which can be imported into magic to create the layout. <br /><br />
 
 Set the appropriate device properties and route the layout.
-![mag_p1](Resources/Lab1/mag_p1.png)<br /><br /><br />
-![mag_p1](Resources/Lab1/mag_p1.png)<br /><br /><br />
-![mag_net](Resources/Lab1/mag_net.png)<br /><br /><br />
+![mag_p1](Resources/Lab1/mag_1.png)<br /><br /><br />
+![mag_p1](Resources/Lab1/mag_p2.png)<br /><br /><br />
 ### Performing LVS checks on testbench and layout netlists
 The netlist of the layout can be extracted using
 ```
