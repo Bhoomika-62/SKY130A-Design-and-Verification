@@ -1,7 +1,7 @@
-# SKY130A Physical Verification — Study Repository
+# SKY130A Design and Verification — Study Repository
 
-This repository is a study/adaptation of the **Physical_Verification_SKY130A** project by
-[yathAg](https://github.com/yathAg/Physical_Verification_SKY130A). It is intended for learning
+This repository is a study/adaptation of the **SKY130A-Design-and-Verification** project by
+[yathAg](https://github.com/Bhoomika-62/SKY130A-Design-and-Verification). It is intended for learning
 and for documenting my own understanding and verification runs. The upstream files and their
 technical contents have not been represented as independently authored work.
 
@@ -58,7 +58,7 @@ Do not claim a DRC-clean or LVS-matching result unless you have run the correspo
 
 ## Attribution and licensing
 
-- Upstream repository: https://github.com/yathAg/Physical_Verification_SKY130A
+- Upstream repository: https://github.com/Bhoomika-62/SKY130A-Design-and-Verification
 - Workshop information: https://www.vlsisystemdesign.com/physical-verification-using-sky130/
 - The upstream README acknowledges R. Timothy Edwards and Kunal Ghosh for workshop creation/support.
 - A copy of the upstream README is retained as `README_UPSTREAM.md` for provenance.
