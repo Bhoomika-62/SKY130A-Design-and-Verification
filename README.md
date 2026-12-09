@@ -59,7 +59,7 @@ Do not claim a DRC-clean or LVS-matching result unless you have run the correspo
 ## Attribution and licensing
 
 - Upstream repository: https://github.com/Bhoomika-62/SKY130A-Design-and-Verification
-- Workshop information: https://www.vlsisystemdesign.com/physical-verification-using-sky130/
+- Workshop information: https://vsdiat.vlsisystemdesign.com/
 - The upstream README acknowledges R. Timothy Edwards and Kunal Ghosh for workshop creation/support.
 - A copy of the upstream README is retained as `README_UPSTREAM.md` for provenance.
 - The supplied archive contains an Apache License 2.0 file under `Lab3_drc/`. That license
