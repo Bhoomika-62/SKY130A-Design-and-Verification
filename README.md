@@ -1,7 +1,7 @@
 # SKY130A Design and Verification — Study Repository
 
 This repository is a study/adaptation of the **SKY130A-Design-and-Verification** project by
-[yathAg](https://github.com/Bhoomika-62/SKY130A-Design-and-Verification). It is intended for learning
+[Bhoomika-62](https://github.com/Bhoomika-62/SKY130A-Design-and-Verification). It is intended for learning
 and for documenting my own understanding and verification runs. The upstream files and their
 technical contents have not been represented as independently authored work.
 
